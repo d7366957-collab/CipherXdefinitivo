@@ -64,6 +64,14 @@ OPEN_APP_TEXT = {
     "en": "🚀 Open CipherX",
 }
 
+# --- NUEVO DICCIONARIO PARA EL CANAL DE PAGOS ---
+PAYOUT_CHANNEL_TEXT = {
+    "es": "💸 Canal de Pagos",
+    "ru": "💸 Канал выплат",
+    "en": "💸 Payout Channel",
+}
+# ------------------------------------------------
+
 LANG_PROMPT_TEXT = {
     "es": "🌐 Selecciona el idioma del bot:",
     "ru": "🌐 Выберите язык бота:",
@@ -118,6 +126,13 @@ def build_start_keyboard(lang: str, payload_arg: str = "") -> InlineKeyboardMark
             ],
             [
                 InlineKeyboardButton(text="💬 Soporte / Support", url="https://t.me/YordanSoporte")
+            ],
+            [
+                # --- BOTÓN DINÁMICO SEGÚN EL IDIOMA ---
+                InlineKeyboardButton(
+                    text=PAYOUT_CHANNEL_TEXT.get(lang, PAYOUT_CHANNEL_TEXT["es"]), 
+                    url="https://t.me/+FQH__J7p9N40ZjNh"
+                )
             ],
             [
                 InlineKeyboardButton(text="🇪🇸 ES", callback_data="set_lang:es"),
