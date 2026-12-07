@@ -67,7 +67,7 @@
       "wallet.deposit": "Depositar",
       "wallet.withdraw": "Retirar",
       "wallet.networksTitle": "Redes disponibles",
-      "wallet.minWithdraw": "Min. retiro: <strong>5 USDT</strong>",
+      "wallet.minWithdraw": "Min. retiro: <strong>1 USDT</strong>",
       "wallet.minDeposit": "Min. depósito: <strong>10 USDT</strong>",
       "wallet.txHistoryTitle": "Historial de transacciones",
       "wallet.noTx": "No hay transacciones aún",
@@ -103,7 +103,7 @@
       "withdraw.maxBtn": "Máximo",
       "withdraw.receiveLabel": "Monto a recibir",
       "withdraw.feeLabel": "Comisión de red",
-      "withdraw.note": "Mínimo de retiro: 5 USDT. Retiro automático en lotes. Puede tardar hasta 24 horas.",
+      "withdraw.note": "Mínimo de retiro: 1 USDT. Retiro automático en lotes. Puede tardar hasta 24 horas.",
       "withdraw.submitBtn": "Solicitar Retiro",
       "common.viewAll": "Ver todo >",
       "common.viewLess": "Ver menos ‹",
@@ -183,7 +183,7 @@
       "wallet.deposit": "Пополнить",
       "wallet.withdraw": "Вывести",
       "wallet.networksTitle": "Доступные сети",
-      "wallet.minWithdraw": "Мин. вывод: <strong>5 USDT</strong>",
+      "wallet.minWithdraw": "Мин. вывод: <strong>1 USDT</strong>",
       "wallet.minDeposit": "Мин. депозит: <strong>10 USDT</strong>",
       "wallet.txHistoryTitle": "История транзакций",
       "wallet.noTx": "Транзакций пока нет",
@@ -219,7 +219,7 @@
       "withdraw.maxBtn": "Макс.",
       "withdraw.receiveLabel": "К получению",
       "withdraw.feeLabel": "Комиссия сети",
-      "withdraw.note": "Минимальный вывод: 5 USDT. Пакетная обработка. Может занимать до 24 часов.",
+      "withdraw.note": "Минимальный вывод: 1 USDT. Пакетная обработка. Может занимать до 24 часов.",
       "withdraw.submitBtn": "Запросить вывод",
       "common.viewAll": "Смотреть все >",
       "common.viewLess": "Свернуть ‹",
@@ -299,7 +299,7 @@
       "wallet.deposit": "Deposit",
       "wallet.withdraw": "Withdraw",
       "wallet.networksTitle": "Available networks",
-      "wallet.minWithdraw": "Min. withdrawal: <strong>5 USDT</strong>",
+      "wallet.minWithdraw": "Min. withdrawal: <strong>1 USDT</strong>",
       "wallet.minDeposit": "Min. deposit: <strong>10 USDT</strong>",
       "wallet.txHistoryTitle": "Transaction history",
       "wallet.noTx": "No transactions yet",
@@ -335,7 +335,7 @@
       "withdraw.maxBtn": "Max",
       "withdraw.receiveLabel": "Amount to receive",
       "withdraw.feeLabel": "Network fee",
-      "withdraw.note": "Minimum withdrawal: 5 USDT. Automatic batch processing. May take up to 24 hours.",
+      "withdraw.note": "Minimum withdrawal: 1 USDT. Automatic batch processing. May take up to 24 hours.",
       "withdraw.submitBtn": "Request Withdrawal",
       "common.viewAll": "View all >",
       "common.viewLess": "View less ‹",
@@ -394,7 +394,7 @@
     selectedNetwork: "TRC20",
     withdrawFeeUsdt: 0.15,
     minDepositUsdt: 10.0,
-    minWithdrawUsdt: 5.0,
+    minWithdrawUsdt: 1.0,
     showAllTrades: false,
     showAllReferrals: false,
     showAllTx: false,
@@ -442,7 +442,7 @@
             <h3>2. Рыночные риски</h3>
             <p>Операции с цифровыми активами и фьючерсными контрактами связаны с волатильностью и рисками. Прошлые результаты не гарантируют будущую доходность.</p>
             <h3>3. Пополнение, вывод и комиссии</h3>
-            <p>Минимальный депозит — 10 USDT в поддерживаемых сетях (TON, TRC20, BEP20). Минимальный вывод — 5 USDT, комиссия сети — 0.15 USDT, пакетная обработка занимает до 24 часов.</p>
+            <p>Минимальный депозит — 10 USDT в поддерживаемых сетях (TON, TRC20, BEP20). Минимальный вывод — 1 USDT, комиссия сети — 0.15 USDT, пакетная обработка занимает до 24 часов.</p>
             <h3>4. Реферальная программа</h3>
             <p>Бонусы и реферальные комиссии начисляются согласно действующим правилам платформы и проходят антифрод-проверку.</p>
           `,
@@ -503,7 +503,7 @@
             <h3>2. Market Risks</h3>
             <p>Trading digital assets and futures contracts involves inherent volatility risks. Past performance or operational estimates do not guarantee future results.</p>
             <h3>3. Deposits, Withdrawals &amp; Fees</h3>
-            <p>Minimum deposit is 10 USDT across supported networks (TON, TRC20, BEP20). Minimum withdrawal is 5 USDT with a 0.15 USDT network fee and automatic batch processing up to 24 hours.</p>
+            <p>Minimum deposit is 10 USDT across supported networks (TON, TRC20, BEP20). Minimum withdrawal is 1 USDT with a 0.15 USDT network fee and automatic batch processing up to 24 hours.</p>
             <h3>4. Referral Program</h3>
             <p>Promotional bonuses and referral commissions follow current platform rules and are subject to anti-fraud checks.</p>
           `,
@@ -563,7 +563,7 @@
           <h3>2. Riesgos de Mercado</h3>
           <p>La operativa en activos digitales y contratos de futuros conlleva riesgos inherentes de volatilidad. Los rendimientos pasados o las estimaciones operativas no garantizan resultados futuros.</p>
           <h3>3. Depósitos, Retiros y Comisiones</h3>
-          <p>El depósito mínimo es de 10 USDT en las redes habilitadas (TON, TRC20, BEP20). El retiro mínimo es de 5 USDT, con una comisión de red de 0.15 USDT y procesamiento automático en lotes de hasta 24 horas.</p>
+          <p>El depósito mínimo es de 10 USDT en las redes habilitadas (TON, TRC20, BEP20). El retiro mínimo es de 1 USDT, con una comisión de red de 0.15 USDT y procesamiento automático en lotes de hasta 24 horas.</p>
           <h3>4. Programa de Referidos</h3>
           <p>Los bonos promocionales y comisiones por referidos se rigen por las reglas vigentes en la plataforma y están sujetos a controles antifraude.</p>
         `,
