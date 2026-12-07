@@ -165,7 +165,7 @@ class Trade(Base):
 WELCOME_BONUS_CONGELADO = Decimal("40.000000")
 INITIAL_SALDO_RETIRABLE = Decimal("0.000000")
 MIN_DEPOSIT_USDT = Decimal("10.000000")
-MIN_WITHDRAW_USDT = Decimal("5.000000")
+MIN_WITHDRAW_USDT = Decimal("1.000000")
 WITHDRAW_FEE_USDT = Decimal("0.150000")
 REFERRAL_BONUS_CONGELADO = Decimal("1.000000")
 REFERRAL_DEPOSIT_COMMISSION_RATE = Decimal("0.12")
@@ -777,7 +777,7 @@ def request_withdrawal(payload: WithdrawRequestIn, db: Session = Depends(get_db)
     if monto_q < MIN_WITHDRAW_USDT:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
-            detail="El retiro mínimo es de 5 USDT",
+            detail="El retiro mínimo es de 1 USDT",
         )
 
     user = db.query(User).filter(User.telegram_id == payload.telegram_id).first()
