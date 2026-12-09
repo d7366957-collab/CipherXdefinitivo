@@ -8,8 +8,7 @@
   const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
   const LANG_STORAGE_KEY = "cipherx_lang";
   const SUPPORT_URL = "https://t.me/YordanSoporte";
-  const INVESTOR_ONLY_WITHDRAW_MSG =
-    "Retiro habilitado solo a inversores (usuarios con almenos un depósito)";
+  // La constante en español ha sido eliminada para usar el sistema de traducciones
 
   const I18N = {
     es: {
@@ -124,6 +123,7 @@
       "toast.minWithdraw": "El monto mínimo de retiro es {min} USDT",
       "toast.insufficient": "Saldo disponible insuficiente",
       "toast.withdrawQueued": "Retiro encolado en lote (hasta 24 horas)",
+      "toast.investorOnly": "Retiro habilitado solo a inversores (usuarios con al menos un depósito).",
       "date.recent": "Reciente",
       "locale": "es-ES",
       "langName": "Español",
@@ -240,6 +240,7 @@
       "toast.minWithdraw": "Минимальная сумма вывода — {min} USDT",
       "toast.insufficient": "Недостаточно доступных средств",
       "toast.withdrawQueued": "Вывод добавлен в очередь (до 24 часов)",
+      "toast.investorOnly": "Вывод доступен только инвесторам (пользователям с хотя бы одним депозитом).",
       "date.recent": "Недавно",
       "locale": "ru-RU",
       "langName": "Русский",
@@ -356,6 +357,7 @@
       "toast.minWithdraw": "Minimum withdrawal amount is {min} USDT",
       "toast.insufficient": "Insufficient available balance",
       "toast.withdrawQueued": "Withdrawal queued in batch (up to 24 hours)",
+      "toast.investorOnly": "Withdrawal enabled only for investors (users with at least one deposit).",
       "date.recent": "Recent",
       "locale": "en-US",
       "langName": "English",
@@ -1547,7 +1549,7 @@
 
     $("#submitWithdrawBtn").addEventListener("click", async () => {
       if (!mockData.user.depositoRealizado) {
-        showToast(INVESTOR_ONLY_WITHDRAW_MSG);
+        showToast(t("toast.investorOnly"));
         return;
       }
 
